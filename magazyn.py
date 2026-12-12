@@ -2,6 +2,7 @@ import random
 import pandas as pd
 
 
+
 PRZYKLADOWE_TOWARY: list[str] = [
     "Mąka pszenna typ 500",
     "Ryż jaśminowy 1 kg",
